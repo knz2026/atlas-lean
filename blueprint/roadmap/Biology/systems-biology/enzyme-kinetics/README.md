@@ -1,11 +1,12 @@
 # Enzyme kinetics
 
-Enzyme mechanisms and their reduced rate laws: the Michaelis–Menten mechanism and a rigorous quasi-steady-state approximation, diagnostic plots and inhibition classes, reversible Michaelis–Menten and convenience kinetics, the Haldane relation, nonsequential two-site phosphorylation, and zero-order ultrasensitivity of covalent modification cycles in the Goldbeter–Koshland model.
+Enzyme mechanisms and their reduced rate laws: the Michaelis–Menten mechanism and a rigorous quasi-steady-state approximation, diagnostic plots and inhibition classes, reversible Michaelis–Menten and convenience kinetics, the Haldane relation, irreversible inhibition, transition-state theory and the equilibrium constant under catalysis, nonsequential two-site phosphorylation, and zero-order ultrasensitivity of covalent modification cycles in the Goldbeter–Koshland model.
 
 - [Michaelis–Menten kinetics and the quasi-steady state](michaelis-menten-kinetics-and-the-quasi-steady-s/README.md)
 - [Diagnostic plots and inhibition classes](diagnostic-plots-and-inhibition/README.md)
 - [Reversible Michaelis–Menten kinetics](reversible-michaelis-menten-kinetics/README.md)
 - [Convenience kinetics](convenience-kinetics/README.md)
+- [Transition-state theory and catalysis](transition-state-theory-and-catalysis/README.md)
 - [Goldbeter–Koshland ultrasensitivity](goldbeter-koshland-ultrasensitivity/README.md)
 
 - [Quasi-steady-state binding in cell-free gene expression](quasi-steady-state-binding-in-cell-free-gene-expression/README.md)

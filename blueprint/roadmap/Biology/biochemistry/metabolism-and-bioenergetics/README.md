@@ -1,6 +1,6 @@
 # Metabolism and bioenergetics
 
-Stoichiometric bookkeeping of the central energy pathways and the thermodynamics of ATP use. Each net reaction is the sum, over named biochemical reactants, of reaction steps printed by its sources, inside a stated boundary; each step is a biochemical reaction at specified pH, balanced in its elements other than hydrogen and in the charge condition of the apparent equilibrium constant. ATP counts are conditional on that boundary and on stated P/O values; none is a yield claimed for a cell.
+Stoichiometric bookkeeping of the central energy pathways, of nitrogen disposal and of nucleotide synthesis, and the thermodynamics of ATP use. Each net reaction is the sum, over named biochemical reactants, of reaction steps printed by its sources, inside a stated boundary; each step is a biochemical reaction at specified pH, balanced in its elements other than hydrogen and in the charge condition of the apparent equilibrium constant. ATP counts are conditional on that boundary and on stated P/O values; none is a yield claimed for a cell.
 
 ## Energy state and coupling
 
@@ -29,6 +29,11 @@ Stoichiometric bookkeeping of the central energy pathways and the thermodynamics
 ## Nitrogen disposal
 
 - [Net reaction of the urea cycle](net-reaction-of-the-urea-cycle.md)
+
+## Nucleotide synthesis
+
+- [Net reaction of de novo purine synthesis to IMP](net-reaction-of-de-novo-purine-synthesis-to-imp.md)
+- [Net reaction of de novo pyrimidine synthesis to UMP](net-reaction-of-de-novo-pyrimidine-synthesis-to-ump.md)
 
 ## Existing foundations to reuse
 

@@ -1,8 +1,9 @@
 # Regulatory and signalling circuits
 
-Gene regulatory, signalling and cellular circuits: Boolean and multivalued logical networks, homeostasis in input–output networks, dose response, circadian and lateral-inhibition oscillators, ribosome flow, enzyme kinetics at low substrate and cell-aggregate mechanics.
+Gene regulatory, signalling and cellular circuits: Boolean and multivalued logical networks, homeostasis in input–output networks, dose response, circadian and lateral-inhibition oscillators, ribosome flow, enzyme kinetics at low substrate, cell-aggregate mechanics, and bistable switches of the cell cycle and of apoptosis.
 
 - [Biphasic dose response](biphasic-dose-response/README.md)
+- [Cell-cycle and apoptosis switches](cell-cycle-and-apoptosis-switches/README.md)
 - [Coherent feed-forward loop](coherent-feed-forward-loop/README.md)
 - [Dominant vertices of Boolean networks](dominant-vertices-of-boolean-networks/README.md)
 - [Generalized ribosome flow models](generalized-ribosome-flow-models/README.md)
