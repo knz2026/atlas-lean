@@ -11,3 +11,5 @@
 - [Absorption equations of the Moran process with edge sampling](is-edge-fixation-function.md)
 - [Weight of the edges leaving a set](out-weight.md)
 - [Weight of the edges entering a set](in-weight.md)
+- [Two Graph Moran](two-graph-moran/README.md)
+- [Two Graph Moran Bounds](two-graph-moran-bounds/README.md)

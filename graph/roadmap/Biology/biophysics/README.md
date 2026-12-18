@@ -12,3 +12,7 @@ Physical models of biological molecules and membranes: statistics of polymer cha
 - [Brownian ratchets and molecular motors](brownian-ratchets-and-molecular-motors/README.md)
 - [Active soft matter and nematodynamics](active-soft-matter/README.md)
 - [Cardiac and muscular tissue continuum mechanobiology](cardiac-and-muscular-mechanobiology/README.md)
+- [Crooks Fluctuation Theorem](crooks-fluctuation-theorem/README.md)
+- [Jarzynski Equality](jarzynski-equality/README.md)
+- [Kinetic Proofreading](kinetic-proofreading/README.md)
+- [Semi Markov Jump Process](semi-markov-jump-process/README.md)

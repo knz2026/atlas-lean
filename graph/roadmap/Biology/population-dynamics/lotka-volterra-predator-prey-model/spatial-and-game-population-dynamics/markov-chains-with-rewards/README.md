@@ -13,3 +13,5 @@ Absorbing Markov chains for life cycles in which every transition pays a random 
 - [Moments of lifetime reproductive output in a Markov chain with rewards](moments-of-lifetime-reproductive-output.md)
 - [Finite-horizon moment recursions for reproductive output](finite-horizon-moment-recursions-for-reproductive-output.md)
 - [Within- and between-trajectory variance of lifetime reproductive output](within-and-between-trajectory-variance-of-lifetime-reproductive-output.md)
+- [Finite-horizon moment recursions for reproductive output](finite-horizon-moment-recursions.md)
+- [Moment recursions in a variable environment](variable-environment-moment-recursions.md)

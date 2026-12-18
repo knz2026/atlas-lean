@@ -4,3 +4,4 @@ Presence–absence data for two species over $N$ sites form a $2\times2$ table w
 
 - [Log-odds affinity under the extended hypergeometric model](log-odds-affinity-under-the-extended-hypergeometric-model.md)
 - [Identifiability of the metanetwork Gibbs model of species co-occurrence](identifiability-of-the-metanetwork-gibbs-model-of-species-co-occurrence.md)
+- [Cooccurrence Affinity](cooccurrence-affinity/README.md)

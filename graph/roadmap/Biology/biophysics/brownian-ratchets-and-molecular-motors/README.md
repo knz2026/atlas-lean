@@ -19,3 +19,4 @@ Overdamped Fokker–Planck transport in periodic potentials, equilibrium zero-cu
 - [Resistance Partition](resistance-partition.md)
 - [Single State Cumulant Rate](single-state-cumulant-rate.md)
 - [Single State Diffusivity](single-state-diffusivity.md)
+- [Stratonovich Steady Velocity Wanted](stratonovich-steady-velocity.md)

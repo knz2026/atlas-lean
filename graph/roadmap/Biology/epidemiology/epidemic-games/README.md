@@ -13,3 +13,5 @@ Population and dynamic games in which individuals choose social contact or vacci
 - [Vaccination strategies and epidemic games](vaccination-strategies-and-epidemic-games/README.md)
 - [Replicator dynamics of intervention adherence](replicator-dynamics-of-intervention-adherence/README.md)
 - [Behavioral replicator dynamics of self-restraint](behavioral-replicator-dynamics-of-self-restraint/README.md)
+- [Social Distancing Game](social-distancing-game/README.md)
+- [Weekly Bang Bang Vaccination](weekly-bang-bang-vaccination/README.md)

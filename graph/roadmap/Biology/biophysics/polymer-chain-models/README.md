@@ -7,3 +7,5 @@
 - [Bending Hamiltonian and persistence length of the worm-like chain](worm-like-chain-bending-hamiltonian-and-persistence-length.md)
 - [Small-force and large-force elasticity of the worm-like chain](worm-like-chain-force-extension-asymptotics.md)
 - [Properties and asymptotic matching of the Marko–Siggia interpolation](marko-siggia-force-extension-interpolation.md)
+- [Freely Jointed Chain](freely-jointed-chain/README.md)
+- [Worm Like Chain](worm-like-chain/README.md)

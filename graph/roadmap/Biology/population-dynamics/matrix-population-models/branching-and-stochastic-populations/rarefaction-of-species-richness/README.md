@@ -6,6 +6,7 @@ Richness counts the distinct species labels present in a survey. Rarefaction ask
 - [Expected Richness Loss](expected-richness-loss.md)
 - [Expected richness lost when a sample is reduced](expected-rarefied-richness-and-sample-coverage.md)
 - [Change in expected richness under Poisson sampling](decomposition-of-temporal-richness-change.md)
+- [Chao Lee Estimator](chao-lee-estimator/README.md)
 
 ## What does a coverage estimate measure?
 
