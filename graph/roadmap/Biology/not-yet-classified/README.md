@@ -2,6 +2,7 @@
 
 Topics added since this subject's fields were last revised, listed here until an editor places them.
 
+- [Kinetic Proofreading](kinetic-proofreading/README.md)
 - [Maximum likelihood from a finite hidden Markov sequence](hidden-markov-mleconsistency/README.md)
 - [Introgression Block](introgression-block/README.md)
 - [Branch And Bound Alignment Bounds](branch-and-bound-alignment-bounds/README.md)

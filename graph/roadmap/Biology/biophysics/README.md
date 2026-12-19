@@ -14,5 +14,4 @@ Physical models of biological molecules and membranes: statistics of polymer cha
 - [Cardiac and muscular tissue continuum mechanobiology](cardiac-and-muscular-mechanobiology/README.md)
 - [Crooks Fluctuation Theorem](crooks-fluctuation-theorem/README.md)
 - [Jarzynski Equality](jarzynski-equality/README.md)
-- [Kinetic Proofreading](kinetic-proofreading/README.md)
 - [Semi Markov Jump Process](semi-markov-jump-process/README.md)
