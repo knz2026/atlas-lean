@@ -5,9 +5,9 @@ element is scaled by activation and by normalized force–length and force–vel
 fibre force and an elastic tendon through the pennation angle. Distributing joint torques among redundant muscles is an
 optimal control problem constrained by these dynamics. Hill's force–velocity hyperbola and its power are stated on
 [Shortening velocity under Hill's
-law](../../../../../Physics/classical-mechanics/particles-and-oscillations/power-of-a-muscle-under-hill-s-law/hill-velocity.md)
+law](../../../../Physics/classical-mechanics/particles-and-oscillations/power-of-a-muscle-under-hill-s-law/hill-velocity.md)
 and the related pages of [Power of a muscle under Hill's
-law](../../../../../Physics/classical-mechanics/particles-and-oscillations/power-of-a-muscle-under-hill-s-law/README.md).
+law](../../../../Physics/classical-mechanics/particles-and-oscillations/power-of-a-muscle-under-hill-s-law/README.md).
 
 - [Problem Data](problem-data.md)
 - [Trajectory](trajectory.md)

@@ -9,7 +9,7 @@ where $\boldsymbol{\sigma}$ is the Cauchy stress tensor, $\operatorname{div}$ is
 $J = \det \mathbf{F}$ with $\mathbf{F} = \partial\boldsymbol{\chi}/\partial\mathbf{X}$ for the deformation
 $\boldsymbol{\chi}$ from reference coordinates $\mathbf X$ to the deformed configuration.
 
-The material obeys the [Guccione strain energy](../fibre-reinforced-hyperelasticity/guccione-strain-energy.md) with
+The material obeys the [Guccione strain energy](../../../physiology/muscle/mathematical-biomechanics/fibre-reinforced-hyperelasticity/guccione-strain-energy.md) with
 $C = 2$ kPa, $b_f = 8$, $b_t = 2$ and $b_{fs} = 4$.
 
 - **Reference domain:** $[0, 10] \times [0, 1] \times [0, 1]$ mm.
@@ -29,7 +29,7 @@ These remarks are background from the source; they are not part of the definitio
 
 ## Depends on
 
-- [Guccione strain energy](../fibre-reinforced-hyperelasticity/guccione-strain-energy.md), for the constitutive law and the incompressibility constraint
+- [Guccione strain energy](../../../physiology/muscle/mathematical-biomechanics/fibre-reinforced-hyperelasticity/guccione-strain-energy.md), for the constitutive law and the incompressibility constraint
 
 ## Proof depends on
 

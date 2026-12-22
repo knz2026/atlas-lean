@@ -12,9 +12,11 @@ ventricular filling to stroke volume within physiological limits, is presented a
 - [Vessel resistance under Poiseuille's law scales as the inverse fourth power of the radius](vessel-resistance-under-poiseuille-s-law.md)
 - [Pressure difference across a narrowing for an ideal fluid](bernoulli-pressure-difference-across-a-narrowing.md)
 - [Frank–Starling mechanism](frank-starling-mechanism.md)
-- [Mathematical hemodynamics](mathematical-hemodynamics/README.md): reduced flow models, fluid–structure coupling, microvascular networks, membrane energies and Bayesian calibration.
-- [Windkessel models and arterial pulse waves](windkessel-and-arterial-pulse-waves/README.md): lumped two-, three-, and four-element arterial impedance models, Moens–Korteweg pulse-wave velocity, and terminal wave reflection.
 
 ## Further mathematical reading
 
 - [From a pressure–flow law to a distributed vessel model](circulatory-and-microvascular-hemodynamics-reading-guide.md)
+
+## Related topics
+
+- [Biofluid mechanics and hemodynamics](../../bioengineering-and-biomechanics/biofluid-mechanics-and-hemodynamics/README.md): Windkessel models and arterial pulse waves, reduced arterial models, microcirculation, blood-cell mechanics and rheology, fluid–structure interaction and inverse hemodynamic calibration.

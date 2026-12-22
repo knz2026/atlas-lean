@@ -78,10 +78,10 @@ statistical model.
 
 ## Depends on
 
-- [Multivariate Gaussian density function](../../../../../Probability/distributions/continuous/gaussian-and-log-normal-laws/multivariate-normal-distribution/gaussian-density/multivariate-gaussian-pdfreal.md), for the likelihoods of both error models
-- [Kernel matrix](../../../../../ComputerScience/machine-learning/supervised-learning/gaussian-process-regression/kernel-matrix.md), for the covariance matrix of the latent process at the measurement times
-- [Regularized kernel matrices are positive definite](../../../../../ComputerScience/machine-learning/supervised-learning/gaussian-process-regression/pos-def-kernel-matrix-add.md), for the positive definiteness of the regularized covariance matrix
-- [Density of the targets in Gaussian-process regression](../../../../../ComputerScience/machine-learning/supervised-learning/gaussian-process-regression/map-targets-eq-with-density.md), for the density of the latent process plus noise, applied to the residual between data and model
+- [Multivariate Gaussian density function](../../../../Probability/distributions/continuous/gaussian-and-log-normal-laws/multivariate-normal-distribution/gaussian-density/multivariate-gaussian-pdfreal.md), for the likelihoods of both error models
+- [Kernel matrix](../../../../ComputerScience/machine-learning/supervised-learning/gaussian-process-regression/kernel-matrix.md), for the covariance matrix of the latent process at the measurement times
+- [Regularized kernel matrices are positive definite](../../../../ComputerScience/machine-learning/supervised-learning/gaussian-process-regression/pos-def-kernel-matrix-add.md), for the positive definiteness of the regularized covariance matrix
+- [Density of the targets in Gaussian-process regression](../../../../ComputerScience/machine-learning/supervised-learning/gaussian-process-regression/map-targets-eq-with-density.md), for the density of the latent process plus noise, applied to the residual between data and model
 
 ## Proof depends on
 

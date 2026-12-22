@@ -13,7 +13,7 @@ The reference domain lies between two surfaces and the base plane $z = 5$ mm, wh
 - the endocardial surface, $r_s = 7$ mm and $r_l = 17$ mm, with $u \in [-\pi, -\arccos(5/17)]$ and $v \in [-\pi, \pi]$;
 - the epicardial surface, $r_s = 10$ mm and $r_l = 20$ mm, with $u \in [-\pi, -\arccos(5/20)]$ and $v \in [-\pi, \pi]$.
 
-The material obeys the [Guccione strain energy](../fibre-reinforced-hyperelasticity/guccione-strain-energy.md) with the
+The material obeys the [Guccione strain energy](../../../physiology/muscle/mathematical-biomechanics/fibre-reinforced-hyperelasticity/guccione-strain-energy.md) with the
 isotropic parameters $C = 10$ kPa and $b_f = b_t = b_{fs} = 1$. The base plane is fixed in all directions. A pressure
 of $10$ kPa acts on the endocardial surface; its direction follows the deformed surface normal, and its magnitude
 scales with the deformed area.
@@ -29,7 +29,7 @@ These remarks are background from the source; they are not part of the definitio
 
 ## Depends on
 
-- [Guccione strain energy](../fibre-reinforced-hyperelasticity/guccione-strain-energy.md), for the constitutive law and the incompressibility constraint
+- [Guccione strain energy](../../../physiology/muscle/mathematical-biomechanics/fibre-reinforced-hyperelasticity/guccione-strain-energy.md), for the constitutive law and the incompressibility constraint
 
 ## Proof depends on
 

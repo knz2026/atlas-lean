@@ -8,7 +8,7 @@ $s \mapsto \mathbf{F}(s)$ is continuously differentiable on $\mathbb{R}$, with $
 are not covered.
 
 Let $W(I_1, I_2, I_3)$ be an isotropic
-[hyperelastic](../fibre-reinforced-hyperelasticity/hyperelastic-material.md) strain energy, on this page twice continuously differentiable, with instantaneous elastic Cauchy stress $\mathbf{T}^{\mathrm{e}}$. Assume a
+[hyperelastic](../../../physiology/muscle/mathematical-biomechanics/fibre-reinforced-hyperelasticity/hyperelastic-material.md) strain energy, on this page twice continuously differentiable, with instantaneous elastic Cauchy stress $\mathbf{T}^{\mathrm{e}}$. Assume a
 stress-free reference configuration, which the source expresses as $W_1 + 2 W_2 + W_3 = 0$ at $(I_1, I_2, I_3) = (3, 3, 1)$,
 with $W_k = \partial W / \partial I_k$. Split $\mathbf{T}^{\mathrm{e}}$ into its
 deviatoric and hydrostatic parts,
@@ -40,8 +40,8 @@ These remarks are background from the source; they are not part of the definitio
 
 ## Depends on
 
-- [Hyperelastic material](../fibre-reinforced-hyperelasticity/hyperelastic-material.md), for $\mathbf{B}$, the invariants, the strain energy and its elastic stress
-- [Deviatoric stress](../../../../../Physics/elasticity-and-structures/linear-elastostatics/cauchy-stress-small-strain-and-mohr-s-circle/deviatoric-stress.md), for the split of the instantaneous elastic Cauchy stress
+- [Hyperelastic material](../../../physiology/muscle/mathematical-biomechanics/fibre-reinforced-hyperelasticity/hyperelastic-material.md), for $\mathbf{B}$, the invariants, the strain energy and its elastic stress
+- [Deviatoric stress](../../../../Physics/elasticity-and-structures/linear-elastostatics/cauchy-stress-small-strain-and-mohr-s-circle/deviatoric-stress.md), for the split of the instantaneous elastic Cauchy stress
 
 ## Proof depends on
 

@@ -87,7 +87,7 @@ given ingredients.
 
 ## Depends on
 
-- [Vessel resistance under Poiseuille's law scales as the inverse fourth power of the radius](../../vessel-resistance-under-poiseuille-s-law.md), for the Poiseuille resistance of a vessel
+- [Vessel resistance under Poiseuille's law scales as the inverse fourth power of the radius](../../../physiology/circulation/vessel-resistance-under-poiseuille-s-law.md), for the Poiseuille resistance of a vessel
 
 ## Proof depends on
 

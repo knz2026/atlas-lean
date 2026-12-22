@@ -16,7 +16,7 @@ $$C\,\frac{dP_c}{dt}(t) + \frac{P_c(t)}{R} = Q(t), \qquad P(t) = Z_c\,Q(t) + P_c
 
 Statement prerequisites:
 
-- [Vessel resistance under Poiseuille's law scales as the inverse fourth power of the radius](../vessel-resistance-under-poiseuille-s-law.md)
+- [Vessel resistance under Poiseuille's law scales as the inverse fourth power of the radius](../../../physiology/circulation/vessel-resistance-under-poiseuille-s-law.md)
 
 ## Sources
 

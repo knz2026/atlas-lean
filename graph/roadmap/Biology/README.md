@@ -54,6 +54,7 @@ compatibility class.
 - [Systems biology](systems-biology/README.md)
 - [Microbiology](microbiology/README.md)
 - [Physiology](physiology/README.md)
+- [Bioengineering and biomechanics](bioengineering-and-biomechanics/README.md)
 - [Pharmacokinetics and pharmacodynamics](pharmacokinetics/README.md)
 - [Mathematical neuroscience](mathematical-neuroscience/README.md)
 

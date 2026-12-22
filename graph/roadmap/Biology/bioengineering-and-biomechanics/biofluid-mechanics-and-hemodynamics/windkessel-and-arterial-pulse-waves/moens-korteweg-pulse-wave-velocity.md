@@ -2,7 +2,7 @@
 
 Linearizing the inviscid one-dimensional compliant-artery balance laws about a resting uniform cross-section yields the one-dimensional wave equation with Bramwell–Hill speed, reducing for a thin-walled elastic tube to the Moens–Korteweg pulse-wave velocity.
 
-**Theorem.** Consider the inviscid, flat-profile ($\mu = 0$, $\alpha = 1$) balance laws of the [one-dimensional blood-flow model](../mathematical-hemodynamics/reduced-arterial-models/damped-one-dimensional-blood-flow-model.md) with a general $C^1$ strictly increasing pressure–area tube law $p(A)$ satisfying $p'(A_0) > 0$ at reference cross-sectional area $A_0 > 0$ and fluid density $\rho > 0$:
+**Theorem.** Consider the inviscid, flat-profile ($\mu = 0$, $\alpha = 1$) balance laws of the [one-dimensional blood-flow model](../reduced-arterial-models/damped-one-dimensional-blood-flow-model.md) with a general $C^1$ strictly increasing pressure–area tube law $p(A)$ satisfying $p'(A_0) > 0$ at reference cross-sectional area $A_0 > 0$ and fluid density $\rho > 0$:
 
 $$A_t + Q_x = 0, \qquad Q_t + \Bigl(\frac{Q^2}{A}\Bigr)_x + \frac{A}{\rho}\,p(A)_x = 0.$$
 
@@ -20,11 +20,11 @@ $$c_0 = \sqrt{\frac{E h}{2 \rho r_0}}.$$
 
 ## Depends on
 
-- [One-dimensional blood-flow model with viscous damping and a power-law tube law](../mathematical-hemodynamics/reduced-arterial-models/damped-one-dimensional-blood-flow-model.md)
+- [One-dimensional blood-flow model with viscous damping and a power-law tube law](../reduced-arterial-models/damped-one-dimensional-blood-flow-model.md)
 
 ## Proof depends on
 
-- [One-dimensional blood-flow model with viscous damping and a power-law tube law](../mathematical-hemodynamics/reduced-arterial-models/damped-one-dimensional-blood-flow-model.md)
+- [One-dimensional blood-flow model with viscous damping and a power-law tube law](../reduced-arterial-models/damped-one-dimensional-blood-flow-model.md)
 
 ## Sources
 

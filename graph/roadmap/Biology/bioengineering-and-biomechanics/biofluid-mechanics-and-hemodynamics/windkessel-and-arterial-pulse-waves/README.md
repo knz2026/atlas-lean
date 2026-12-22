@@ -10,5 +10,5 @@ Lumped-parameter arterial impedance models (two-, three-, and four-element Windk
 
 ## Related topics
 
-- [Circulation](../README.md)
-- [Mathematical hemodynamics](../mathematical-hemodynamics/README.md)
+- [Circulation](../../../physiology/circulation/README.md)
+- [Mathematical hemodynamics](../README.md)

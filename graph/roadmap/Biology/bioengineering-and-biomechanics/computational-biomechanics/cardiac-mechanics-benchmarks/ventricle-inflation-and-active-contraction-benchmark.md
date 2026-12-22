@@ -18,7 +18,7 @@ where
 
 $$\frac{\partial \mathbf{x}}{\partial u} = \bigl( r_s \cos u \cos v, \; r_s \cos u \sin v, \; -r_l \sin u \bigr), \qquad \frac{\partial \mathbf{x}}{\partial v} = \bigl( -r_s \sin u \sin v, \; r_s \sin u \cos v, \; 0 \bigr).$$
 
-The passive material obeys the [Guccione strain energy](../fibre-reinforced-hyperelasticity/guccione-strain-energy.md)
+The passive material obeys the [Guccione strain energy](../../../physiology/muscle/mathematical-biomechanics/fibre-reinforced-hyperelasticity/guccione-strain-energy.md)
 with $C = 2$ kPa, $b_f = 8$, $b_t = 2$ and $b_{fs} = 4$, under the incompressibility constraint $J=\det\mathbf F=1$. The source prescribes the stress of this problem by
 
 $$\mathbf{T} = \mathbf{T}_p + T_a \, \mathbf{f} \mathbf{f}^{\mathrm{T}}, \qquad \mathbf{T}_p = \frac{\partial W}{\partial \mathbf{E}}, \qquad T_a = 60 \text{ kPa},$$
@@ -47,7 +47,7 @@ These remarks are background from the source; they are not part of the definitio
 ## Depends on
 
 - [Ventricle inflation benchmark data](ventricle-inflation-benchmark.md), for the geometry and the displacement condition
-- [Guccione strain energy](../fibre-reinforced-hyperelasticity/guccione-strain-energy.md), for the passive stress
+- [Guccione strain energy](../../../physiology/muscle/mathematical-biomechanics/fibre-reinforced-hyperelasticity/guccione-strain-energy.md), for the passive stress
 
 ## Proof depends on
 
